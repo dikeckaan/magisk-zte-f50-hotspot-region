@@ -1,0 +1,7 @@
+id=hotspot-region
+name=Hotspot Region (WiFi Country Code)
+version=v1.0.0
+versionCode=1
+author=kaandikec
+description=Changes the WiFi regulatory region (country code) of the ZTE F50 hotspot at runtime via 'cmd wifi force-country-code' — NO file/NVRAM/hostapd edits, no bootloop risk, fully reversible. Default TR, selectable (TR/US/CN/DE/GB/JP/00). Re-applies on boot + optional 120s drift watcher. Control from ADB (region.sh / hotspot-region CLI) or statusbot /region. Standalone, no bin-utils dependency.
+updateJson=https://raw.githubusercontent.com/dikeckaan/magisk-zte-f50-hotspot-region/main/update.json

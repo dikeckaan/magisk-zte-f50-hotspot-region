@@ -1,0 +1,4 @@
+#!/system/bin/sh
+# Thin convenience wrapper so ADB users can run `hotspot-region <cmd>` instead
+# of the full module path. Delegates to the module's single-source CLI.
+exec /system/bin/sh /data/adb/modules/hotspot-region/region.sh "$@"
